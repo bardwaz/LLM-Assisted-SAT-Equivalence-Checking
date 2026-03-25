@@ -1,0 +1,28 @@
+CS525 Phase 1: Multiplier Equivalence Benchmark
+===============================================
+Bit-width: 4
+
+real	0m0.114s
+user	0m0.109s
+sys	0m0.011s
+-----------------------------------------------
+Bit-width: 8
+
+real	0m4.230s
+user	0m4.269s
+sys	0m0.033s
+-----------------------------------------------
+Bit-width: 16
+[-] CaDiCaL failed with exit code: 0
+
+real	9m2.351s
+user	9m2.130s
+sys	0m0.352s
+-----------------------------------------------
+Bit-width: 32
+[ERROR] Command failed with code: 2
+
+real	0m0.146s
+user	0m0.129s
+sys	0m0.023s
+-----------------------------------------------
